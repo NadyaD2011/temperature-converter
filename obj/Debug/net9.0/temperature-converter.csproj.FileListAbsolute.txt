@@ -1,0 +1,14 @@
+C:\Users\User\Desktop\папка\temperature-converter\bin\Debug\net9.0\temperature-converter.exe
+C:\Users\User\Desktop\папка\temperature-converter\bin\Debug\net9.0\temperature-converter.deps.json
+C:\Users\User\Desktop\папка\temperature-converter\bin\Debug\net9.0\temperature-converter.runtimeconfig.json
+C:\Users\User\Desktop\папка\temperature-converter\bin\Debug\net9.0\temperature-converter.dll
+C:\Users\User\Desktop\папка\temperature-converter\bin\Debug\net9.0\temperature-converter.pdb
+C:\Users\User\Desktop\папка\temperature-converter\obj\Debug\net9.0\temperature-converter.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\папка\temperature-converter\obj\Debug\net9.0\temperature-converter.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\папка\temperature-converter\obj\Debug\net9.0\temperature-converter.AssemblyInfo.cs
+C:\Users\User\Desktop\папка\temperature-converter\obj\Debug\net9.0\temperature-converter.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\папка\temperature-converter\obj\Debug\net9.0\temperature-converter.dll
+C:\Users\User\Desktop\папка\temperature-converter\obj\Debug\net9.0\refint\temperature-converter.dll
+C:\Users\User\Desktop\папка\temperature-converter\obj\Debug\net9.0\temperature-converter.pdb
+C:\Users\User\Desktop\папка\temperature-converter\obj\Debug\net9.0\temperature-converter.genruntimeconfig.cache
+C:\Users\User\Desktop\папка\temperature-converter\obj\Debug\net9.0\ref\temperature-converter.dll
